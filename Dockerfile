@@ -1,5 +1,5 @@
 # This file is a template, and might need editing before it works on your project.
-FROM gradle:8.14.9-jdk17
+FROM gradle:9.9.4-jdk17
 
 RUN set -o errexit -o nounset \
     && apt-get update \
